@@ -3,4 +3,4 @@
 
 Welcome to the acrylic wiki!
 
-Read more about color schemes [here](https://github.com/Arsh23/acrylic#example-usecases)
+Read more about color schemes [here](https://github.com/prdx23/acrylic#example-usecases)
