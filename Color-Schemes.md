@@ -25,7 +25,7 @@ cyan_triads = cyan.scheme(Schemes.TRIADIC, fuzzy=RANDOM)
 ## `Schemes.ANALOGOUS`
 ## `Schemes.COMPLEMENTARY`
 ## `Schemes.TRIADIC` or `Schemes.TRIANGLE`
-## `Schemes.TETRADIC` or `SQUARE`
+## `Schemes.TETRADIC` or `Schemes.SQUARE`
 ## `Schemes.MONOCHROMATIC`
 ## `Schemes.SHADES`
 ## `Schemes.SPLIT_COMPLEMENTARY`
